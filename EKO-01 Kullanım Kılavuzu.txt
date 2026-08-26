@@ -1,0 +1,36 @@
+EKO-01 Kullanım Kılavuzu (Windows için)
+Kılavuz https://creativecommons.org/licenses/by/4.0/ ile lisanslanmıştır.
+(CC BY 4.0 Atıf) by AliHilmio55
+1. Bölüm - Kurulum:
+EKO-01'i kullanmak için ilk önce local olarak yapay zeka kullanmayı
+sağlayan bir yazılım gerekmektedir. Ben bu kılavuzda hem kullanımı
+kolay hem de hafif olduğu için "llama.cpp" kullanacağım.
+İlk önce llama.cpp'yi GitHub repository'sinden indirmemiz gerekiyor:
+https://github.com/ggml-org/llama.cpp
+Kurulum için:
+https://github.com/ggml-org/llama.cpp/releases/tag/b10632
+(veya daha yeni bir sürüm)
+adresinden kendi işletim sisteminize uygun olan paketi seçmeniz
+gerekmektedir.
+Elinizde .zip ile sıkıştırılmış bir dosya olacaktır.
+Zip dosyasını C:\llama klasörüne çıkarın.
+Sonra bilgisayarınızda "Windows PowerShell" uygulamasını açın.
+Yazacağınız komut:
+1: cd C:\llama
+(veya llama.cpp'yi hangi konuma çıkardıysanız o konumu kullanın.)
+PowerShell'i arkada açık bırakın.
+Şimdi EKO'yu bilgisayarımıza indireceğiz.
+Bir Google Drive linki olacak.
+https://www.youtube.com/shorts/YPz31N24IiM
+"3 kişilik bisiklet" videosunda bir QR kod olacaktır.
+O sizi Google Drive linkine yönlendirir.
+Çok mu üşengeçsiniz?
+O zaman Google Drive linkinden indirin!
+Tek ihtiyacınız olan aşağıdaki linki açıp dosyayı indirmek:
+https://drive.google.com/file/d/1WC6YqzYybmvPCqQVQHzfx2sEyrprmwIM/view?pli=1
+Şimdi indirdiğiniz dosyayı C:\llama klasörüne atın ve tekrar
+PowerShell'e girip şu komutu yazın
+(eğer dosya adını değiştirmediyseniz):
+2: .\llama-cli.exe -m C:\llama\EKO-01.gguf
+2. Bölüm - Bu kadardı!
+Artık istediğiniz gibi EKO ile konuşabilirsiniz!
